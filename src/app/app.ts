@@ -3,10 +3,18 @@ import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('angular-basic');
+  name = 'Angular';
+  age = '999';
+  address = signal('Earth');
+
+  showAddress() {
+    return this.address();
+  }
 }
+
+
